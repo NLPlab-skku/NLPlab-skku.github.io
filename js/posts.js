@@ -184,6 +184,54 @@ window.POSTS = {
   ],
   video: [
     {
+      title: 'Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference',
+      author: '김정우',
+      date: '2026.11.18',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-18-Long-Context Modeling.md',
+      attachments: []
+    },
+    {
+      title: 'Bottlenecked Transformers: Periodic KV Cache Consolidation for Generalised Reasoning',
+      author: '이예원',
+      date: '2026.11.18',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-18-Bottlenecked Transformers.md',
+      attachments: []
+    },
+    {
+      title: 'Adaptive Order Policies for Masked Diffusion',
+      author: '김택림',
+      date: '2026.11.18',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-18-Adaptive Order Policies.md',
+      attachments: []
+    },
+    {
+      title: 'HopRAG: Multi-Hop Reasoning for Logic-Aware Retrieval-Augmented Generation',
+      author: '김근하',
+      date: '2026.11.11',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-11-HopRAG.md',
+      attachments: []
+    },
+    {
+      title: 'Geometric Gain Graph: Zero-Token Graph Construction for Multi-Hop RAG',
+      author: '강수빈',
+      date: '2026.11.11',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-11-Geometric Gain Graph.md',
+      attachments: []
+    },
+    {
+      title: 'DecisionRank: On-Policy Distillation for Decision-Model',
+      author: '한준호',
+      date: '2026.11.11',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-11-DecisionRank.md',
+      attachments: []
+    },
+    {
       title: 'Group-Aware Adaptive Retrieval for Evidence Navigation',
       author: '강수빈',
       date: '2026.10.07',
