@@ -208,14 +208,6 @@ window.POSTS = {
       attachments: []
     },
     {
-      title: 'HopRAG: Multi-Hop Reasoning for Logic-Aware Retrieval-Augmented Generation',
-      author: '김근하',
-      date: '2026.11.11',
-      category: '',
-      mdPath: '../_posts/2026/11/2026-11-11-HopRAG.md',
-      attachments: []
-    },
-    {
       title: 'Geometric Gain Graph: Zero-Token Graph Construction for Multi-Hop RAG',
       author: '강수빈',
       date: '2026.11.11',
@@ -229,6 +221,14 @@ window.POSTS = {
       date: '2026.11.11',
       category: '',
       mdPath: '../_posts/2026/11/2026-11-11-DecisionRank.md',
+      attachments: []
+    },
+    {
+      title: 'HopRAG: Multi-Hop Reasoning for Logic-Aware Retrieval-Augmented Generation',
+      author: '김근하',
+      date: '2026.11.11',
+      category: '',
+      mdPath: '../_posts/2026/11/2026-11-11-HopRAG.md',
       attachments: []
     },
     {
