@@ -24,6 +24,7 @@
       box-shadow: 0 2px 8px rgba(0,0,0,0.08);
       cursor: pointer; transition: transform 0.2s, box-shadow 0.2s;
       background: #111;
+      display: flex; flex-direction: column;
     }
     .photo-card:hover { transform: scale(1.02); box-shadow: 0 6px 20px rgba(0,0,0,0.14); }
     .photo-thumb {
@@ -34,7 +35,7 @@
       transition: transform 0.3s;
     }
     .photo-card:hover .photo-thumb img { transform: scale(1.06); }
-    .photo-caption { padding: 10px 14px; font-size: 13px; color: var(--text-muted); background: var(--white); }
+    .photo-caption { flex: 1; padding: 10px 14px; font-size: 13px; color: var(--text-muted); background: var(--white); }
 
     /* Lightbox */
     .lightbox {
@@ -87,6 +88,10 @@
   <div class="photo-group">
     <div class="photo-group-title">2026</div>
     <div class="photo-grid">
+      <div class="photo-card" data-src="/assets/img/2026/12_ksc.jpg" data-cap="26년 12월: 경주 한국소프트웨어종합학술대회 참석">
+        <div class="photo-thumb"><img src="/assets/img/2026/12_ksc.jpg" alt="한국소프트웨어종합학술대회"></div>
+        <div class="photo-caption">26년 12월: 경주 한국소프트웨어종합학술대회 참석</div>
+      </div>
       <div class="photo-card" data-src="/assets/img/2026/12_birth.png" data-cap="26년 12월: 12월 생일파티">
         <div class="photo-thumb"><img src="/assets/img/2026/12_birth.png" alt="12월 생일파티"></div>
         <div class="photo-caption">26년 12월: 12월 생일파티</div>
